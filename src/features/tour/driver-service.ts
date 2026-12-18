@@ -194,7 +194,7 @@ export const TOUR_STEPS: Record<TourKey, TourStep[]> = {
     {
       element: "#tour-home-stats",
       icon: House,
-      title: "Bem-vindo ao Nexo",
+      title: "Bem-vindo ao Liame",
       description: "Este é o seu ponto de partida: conversas, páginas, contatos e resultados num lugar só.",
       side: "bottom",
       align: "start",

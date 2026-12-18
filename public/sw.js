@@ -1,4 +1,4 @@
-/* Service worker do painel do Nexo: só recebe avisos (push). Não guarda nada em cache. */
+/* Service worker do painel do Liame: só recebe avisos (push). Não guarda nada em cache. */
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (event) => event.waitUntil(self.clients.claim()));
 
@@ -10,7 +10,7 @@ self.addEventListener("push", (event) => {
     data = { body: event.data ? event.data.text() : "" };
   }
   event.waitUntil(
-    self.registration.showNotification(data.title || "Nexo", {
+    self.registration.showNotification(data.title || "Liame", {
       body: data.body || "",
       icon: "/icon-192.png",
       tag: data.tag,

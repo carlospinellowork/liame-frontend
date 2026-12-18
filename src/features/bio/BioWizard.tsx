@@ -162,7 +162,7 @@ function buildPayload(s: WizardState) {
     links.push({ id: `lnk-${newKey()}`, kind: "pix", label: preset.pixLabel, pixKey: s.pixKey.trim(), pixName: s.pixName.trim(), pixCity: s.pixCity.trim() });
   }
   const whatsappUrl = s.links.find((l) => l.kind === "whatsapp")?.url;
-  // Produtos do Nexo levam ao WhatsApp com a mensagem padrão; o kit muda só o botão principal.
+  // Produtos do Liame levam ao WhatsApp com a mensagem padrão; o kit muda só o botão principal.
   const products = s.products.filter((p) => p.name.trim()).map((p) => productFromRow(p, whatsappUrl));
   return {
     audience: s.audience ?? "business",
@@ -568,7 +568,7 @@ export function BioWizard({ onLock, onCreated }: BioWizardProps) {
     // 2: links
     <div key="links" className="flex flex-col gap-4">
       <h1 className="text-[26px] font-extrabold leading-tight tracking-tight text-text-primary">Cole seus links</h1>
-      <p className="text-[15px] text-text-secondary">Cole um ou vários. O Nexo reconhece Instagram, TikTok, YouTube, WhatsApp, Mercado Livre, Shopee e sites.</p>
+      <p className="text-[15px] text-text-secondary">Cole um ou vários. O Liame reconhece Instagram, TikTok, YouTube, WhatsApp, Mercado Livre, Shopee e sites.</p>
       <div className="flex flex-col gap-2">
         <label htmlFor="bio-links" className="sr-only">
           Links para adicionar
@@ -641,7 +641,7 @@ export function BioWizard({ onLock, onCreated }: BioWizardProps) {
               <Label htmlFor="pix-city">Cidade</Label>
               <input id="pix-city" className={inputClass} value={s.pixCity} maxLength={15} onChange={(e) => set({ pixCity: e.target.value })} />
             </div>
-            <p className="text-[12px] leading-snug text-text-secondary">O dinheiro vai direto para a sua chave. O Nexo não confirma o pagamento.</p>
+            <p className="text-[12px] leading-snug text-text-secondary">O dinheiro vai direto para a sua chave. O Liame não confirma o pagamento.</p>
           </div>
         )}
       </div>

@@ -1,4 +1,4 @@
-/** Espelho de nexo-backend/src/domain/profile/contract.ts. */
+/** Espelho de liame-backend/src/domain/profile/contract.ts. */
 export const AVATAR_COLORS = ["violet", "blue", "teal", "green", "amber", "orange", "pink", "graphite"] as const;
 export type AvatarColor = (typeof AVATAR_COLORS)[number];
 

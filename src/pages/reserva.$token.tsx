@@ -5,10 +5,10 @@ import { API_ORIGIN } from "../api/instance";
 import { durationLabel, timeIn } from "../features/agenda/types";
 import { Badge } from "../shared/components/ui/Badge";
 import { Button } from "../shared/components/ui/Button";
-import { SealPill } from "../shared/components/ui/NexoSeal";
+import { SealPill } from "../shared/components/ui/LiameSeal";
 import { Calendar, CheckCircle2, ChevronRight, Clock, Download, Loader2, X } from "../shared/icons";
 
-const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://nexo.app";
+const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://liame.app";
 
 export const Route = createFileRoute("/reserva/$token")({
   component: BookingPage,
@@ -149,7 +149,7 @@ function BookingPage() {
         )}
       </main>
       <div className="mt-8 flex flex-col items-center gap-2">
-        {/* Crescimento embutido (Etapa 17): quem marcou pelo link conhece o Nexo, e o cadastro conta como vindo da reserva. */}
+        {/* Crescimento embutido (Etapa 17): quem marcou pelo link conhece o Liame, e o cadastro conta como vindo da reserva. */}
         <a
           href={`${SITE_URL}/?via=reserva`}
           target="_blank"
@@ -158,7 +158,7 @@ function BookingPage() {
         >
           <span className="flex min-w-0 flex-1 flex-col">
             <span className="text-[14px] font-semibold text-text-primary">Tem um negócio? Receba reservas assim também.</span>
-            <span className="text-[12.5px] text-text-secondary">Crie a sua agenda e a sua bio no Nexo, grátis.</span>
+            <span className="text-[12.5px] text-text-secondary">Crie a sua agenda e a sua bio no Liame, grátis.</span>
           </span>
           <ChevronRight size={18} className="shrink-0 text-text-secondary" />
         </a>

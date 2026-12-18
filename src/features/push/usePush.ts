@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { api } from "../../api/instance";
 
 /**
- * Avisos no celular. "needs-install": iPhone só recebe avisos com o Nexo instalado na tela de início.
+ * Avisos no celular. "needs-install": iPhone só recebe avisos com o Liame instalado na tela de início.
  * O estado vive fora do React para o cartão do Início e o item do menu andarem juntos.
  */
 export type PushStatus = "loading" | "unsupported" | "needs-install" | "denied" | "off" | "on";

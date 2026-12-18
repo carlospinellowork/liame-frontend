@@ -20,7 +20,7 @@ export interface NetworkGuide {
 
 /**
  * O caminho até o campo de link de cada rede. Nenhuma delas deixa outro app mexer no perfil de ninguém (não há API
- * para isso), então o Nexo deixa o link copiado, abre a rede e mostra onde tocar. Os desenhos não são prints.
+ * para isso), então o Liame deixa o link copiado, abre a rede e mostra onde tocar. Os desenhos não são prints.
  */
 export const NETWORKS: Record<SocialNetwork, NetworkGuide> = {
   instagram: {
@@ -37,7 +37,7 @@ export const NETWORKS: Record<SocialNetwork, NetworkGuide> = {
       ],
     },
     whereTitle: "Toque em Links › Adicionar link externo",
-    where: `Cole o link no campo **URL**, escreva um título (ex.: “Fale comigo” ou “Agende aqui”) e toque em **Concluir**. Se já tiver outros links, arraste o do Nexo para o primeiro lugar.`,
+    where: `Cole o link no campo **URL**, escreva um título (ex.: “Fale comigo” ou “Agende aqui”) e toque em **Concluir**. Se já tiver outros links, arraste o do Liame para o primeiro lugar.`,
     check: `O link aparece logo abaixo do texto da bio, com um ícone de corrente. Não cole o link no texto da bio: ali o Instagram não deixa clicar.`,
   },
   tiktok: {
@@ -55,7 +55,7 @@ export const NETWORKS: Record<SocialNetwork, NetworkGuide> = {
     },
     whereTitle: "Toque em Site, cole o link e salve",
     where: `O endereço aparece clicável logo abaixo da sua bio, para todo mundo que visitar o perfil.`,
-    check: `Abra o seu perfil e toque no link para ver a sua bio do Nexo abrindo.`,
+    check: `Abra o seu perfil e toque no link para ver a sua bio do Liame abrindo.`,
     note: `Não aparece o campo **Site**? O TikTok só mostra para contas comerciais (ou com mais seguidores). Mude em **Configurações › Conta › Mudar para conta comercial**: é grátis e leva um minuto.`,
   },
   whatsapp: {

@@ -1,6 +1,6 @@
 /**
  * Pix direto, sem gateway: monta o "Pix copia e cola" (BR Code estático, padrão EMV do Banco Central).
- * O Nexo não recebe nem confirma o pagamento; o dinheiro vai direto para a chave informada.
+ * O Liame não recebe nem confirma o pagamento; o dinheiro vai direto para a chave informada.
  */
 
 /** Chave Pix normalizada (CPF/CNPJ só dígitos, e-mail, telefone +55 ou chave aleatória); "" se inválida. */

@@ -6,7 +6,7 @@ export const Route = createFileRoute("/privacidade")({
   component: () => (
     <LegalPage
       title="Política de Privacidade"
-      intro="Como o Nexo trata os dados de quem usa o painel e dos visitantes das bios, páginas e bots."
+      intro="Como o Liame trata os dados de quem usa o painel e dos visitantes das bios, páginas e bots."
       sections={PRIVACY}
       other={{ to: "/termos", label: "Termos de Uso" }}
     />

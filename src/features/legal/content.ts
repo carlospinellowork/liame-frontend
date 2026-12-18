@@ -1,12 +1,12 @@
 /**
- * Termos de uso e política de privacidade do Nexo (fase de testes). Texto fiel ao que o produto faz hoje:
- * mude junto quando mudar o que o Nexo coleta, guarda ou compartilha. Antes de clientes pagantes: revisão jurídica.
+ * Termos de uso e política de privacidade do Liame (fase de testes). Texto fiel ao que o produto faz hoje:
+ * mude junto quando mudar o que o Liame coleta, guarda ou compartilha. Antes de clientes pagantes: revisão jurídica.
  */
 
 export const LEGAL = {
   responsible: "Carlos Pinello, pessoa física",
   city: "Poá, SP",
-  email: "suportenexo@gmail.com",
+  email: "suporteliame@gmail.com",
   updatedAt: "5 de novembro de 2026",
 };
 
@@ -20,15 +20,15 @@ export const PRIVACY: LegalSection[] = [
   {
     title: "Quem somos",
     paragraphs: [
-      `O Nexo é um serviço em fase de testes, operado por ${LEGAL.responsible}, de ${LEGAL.city}. Para qualquer assunto sobre os seus dados, escreva para ${LEGAL.email}.`,
-      "Esta política explica, em linguagem simples, quais dados o Nexo trata, para quê, com quem compartilha e como você pode exercer os seus direitos pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).",
+      `O Liame é um serviço em fase de testes, operado por ${LEGAL.responsible}, de ${LEGAL.city}. Para qualquer assunto sobre os seus dados, escreva para ${LEGAL.email}.`,
+      "Esta política explica, em linguagem simples, quais dados o Liame trata, para quê, com quem compartilha e como você pode exercer os seus direitos pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).",
     ],
   },
   {
     title: "Dois papéis diferentes",
     items: [
-      "Dados de quem usa o painel do Nexo (você, que cria a bio, o bot ou a página): o Nexo é o controlador.",
-      "Dados dos visitantes das bios e páginas e de quem conversa com os bots: quem decide coletá-los é o negócio dono da bio ou do bot, que é o controlador. O Nexo trata esses dados em nome dele, como operador.",
+      "Dados de quem usa o painel do Liame (você, que cria a bio, o bot ou a página): o Liame é o controlador.",
+      "Dados dos visitantes das bios e páginas e de quem conversa com os bots: quem decide coletá-los é o negócio dono da bio ou do bot, que é o controlador. O Liame trata esses dados em nome dele, como operador.",
     ],
   },
   {
@@ -55,13 +55,13 @@ export const PRIVACY: LegalSection[] = [
     items: [
       "Prestar o serviço: mostrar a bio e as páginas, fazer o bot responder, entregar os leads e os números ao negócio.",
       "Segurança: evitar abuso, golpes e acessos indevidos (inclusive limitar a quantidade de pedidos).",
-      "Melhorar o Nexo na fase de testes, com dados agregados.",
+      "Melhorar o Liame na fase de testes, com dados agregados.",
       "Bases legais: execução do contrato com quem usa o painel, legítimo interesse (segurança e melhoria) e, quando for o caso, o consentimento. Para os dados dos visitantes, a base legal é definida pelo negócio controlador.",
     ],
   },
   {
     title: "Com quem compartilhamos",
-    paragraphs: ["Não vendemos dados. Usamos estes fornecedores para o Nexo funcionar, que podem tratar dados fora do Brasil (Estados Unidos), com contratos e medidas de segurança próprios:"],
+    paragraphs: ["Não vendemos dados. Usamos estes fornecedores para o Liame funcionar, que podem tratar dados fora do Brasil (Estados Unidos), com contratos e medidas de segurança próprios:"],
     items: [
       "Vercel: hospedagem do painel e do site.",
       "Render: servidor da aplicação.",
@@ -85,7 +85,7 @@ export const PRIVACY: LegalSection[] = [
     title: "Seus direitos",
     paragraphs: [
       `Você pode pedir confirmação de que tratamos seus dados, acesso, correção, anonimização, portabilidade, exclusão, informação sobre compartilhamento e revogar o consentimento. Escreva para ${LEGAL.email}; respondemos em até 15 dias.`,
-      "Se você é visitante de uma bio ou cliente de um negócio que usa o Nexo, o pedido vai primeiro para esse negócio, que é quem decide sobre os seus dados. Se não conseguir falar com ele, escreva para nós que ajudamos.",
+      "Se você é visitante de uma bio ou cliente de um negócio que usa o Liame, o pedido vai primeiro para esse negócio, que é quem decide sobre os seus dados. Se não conseguir falar com ele, escreva para nós que ajudamos.",
     ],
   },
   {
@@ -105,20 +105,20 @@ export const PRIVACY: LegalSection[] = [
   },
   {
     title: "Crianças e adolescentes",
-    paragraphs: ["O painel do Nexo é para maiores de 18 anos ou para negócios. Não coletamos de propósito dados de menores no painel."],
+    paragraphs: ["O painel do Liame é para maiores de 18 anos ou para negócios. Não coletamos de propósito dados de menores no painel."],
   },
   {
     title: "Mudanças nesta política",
-    paragraphs: ["Esta política pode mudar, principalmente enquanto o Nexo está em testes. Quando a mudança for importante, avisamos no painel ou por e-mail."],
+    paragraphs: ["Esta política pode mudar, principalmente enquanto o Liame está em testes. Quando a mudança for importante, avisamos no painel ou por e-mail."],
   },
 ];
 
 export const TERMS: LegalSection[] = [
   {
-    title: "Sobre o Nexo e esta fase",
+    title: "Sobre o Liame e esta fase",
     paragraphs: [
-      `O Nexo é um serviço para criar bios que conversam, bots de atendimento, páginas e QR Codes. Ele é operado por ${LEGAL.responsible}, de ${LEGAL.city}, contato ${LEGAL.email}.`,
-      "O Nexo está em fase de testes e é gratuito nesta fase. Recursos podem mudar, sair do ar ou ter falhas. Fazemos o possível para não perder dados, mas não garantimos disponibilidade contínua. Se um dia for preciso apagar dados de teste, avisamos antes.",
+      `O Liame é um serviço para criar bios que conversam, bots de atendimento, páginas e QR Codes. Ele é operado por ${LEGAL.responsible}, de ${LEGAL.city}, contato ${LEGAL.email}.`,
+      "O Liame está em fase de testes e é gratuito nesta fase. Recursos podem mudar, sair do ar ou ter falhas. Fazemos o possível para não perder dados, mas não garantimos disponibilidade contínua. Se um dia for preciso apagar dados de teste, avisamos antes.",
     ],
   },
   {
@@ -131,7 +131,7 @@ export const TERMS: LegalSection[] = [
   },
   {
     title: "O que você pode e não pode fazer",
-    paragraphs: ["Use o Nexo de forma legal e honesta. É proibido usar o Nexo para:"],
+    paragraphs: ["Use o Liame de forma legal e honesta. É proibido usar o Liame para:"],
     items: [
       "Golpes, phishing, links enganosos ou QR Codes que levem a páginas falsas.",
       "Spam, mensagens em massa sem pedido ou qualquer coisa contra as regras do WhatsApp, Instagram, Telegram, Mercado Livre e outras plataformas.",
@@ -142,13 +142,13 @@ export const TERMS: LegalSection[] = [
   {
     title: "Dados dos seus clientes",
     paragraphs: [
-      "Quando a sua bio, página ou bot coleta dados de visitantes (nome, telefone, e-mail, mensagens), você é o controlador desses dados pela LGPD: precisa ter base legal para tratá-los, informar seus clientes e atender aos pedidos deles. O Nexo trata esses dados em seu nome, como descrito na Política de Privacidade.",
+      "Quando a sua bio, página ou bot coleta dados de visitantes (nome, telefone, e-mail, mensagens), você é o controlador desses dados pela LGPD: precisa ter base legal para tratá-los, informar seus clientes e atender aos pedidos deles. O Liame trata esses dados em seu nome, como descrito na Política de Privacidade.",
     ],
   },
   {
     title: "Seu conteúdo",
     paragraphs: [
-      "O conteúdo que você cria continua sendo seu. Você nos autoriza a guardá-lo e exibi-lo só para fazer o serviço funcionar (por exemplo, mostrar a sua bio para quem a visita). Você garante que tem o direito de usar os textos, imagens e marcas que coloca no Nexo.",
+      "O conteúdo que você cria continua sendo seu. Você nos autoriza a guardá-lo e exibi-lo só para fazer o serviço funcionar (por exemplo, mostrar a sua bio para quem a visita). Você garante que tem o direito de usar os textos, imagens e marcas que coloca no Liame.",
     ],
   },
   {
@@ -167,7 +167,7 @@ export const TERMS: LegalSection[] = [
   {
     title: "Responsabilidade",
     paragraphs: [
-      "O Nexo é oferecido como está, nesta fase de testes. Não respondemos por perdas indiretas, por decisões tomadas com base nos números do painel, nem por regras e mudanças das plataformas de terceiros (WhatsApp, Instagram, marketplaces). Nada nestes termos limita direitos que a lei garante ao consumidor.",
+      "O Liame é oferecido como está, nesta fase de testes. Não respondemos por perdas indiretas, por decisões tomadas com base nos números do painel, nem por regras e mudanças das plataformas de terceiros (WhatsApp, Instagram, marketplaces). Nada nestes termos limita direitos que a lei garante ao consumidor.",
     ],
   },
   {

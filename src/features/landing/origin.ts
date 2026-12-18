@@ -1,7 +1,7 @@
 import { API_ORIGIN } from "../../api/instance";
 
 /*
- * De onde veio quem abriu a bio (Etapa 14). Mesma lista em nexo-backend/src/domain/landing/origin.ts.
+ * De onde veio quem abriu a bio (Etapa 14). Mesma lista em liame-backend/src/domain/landing/origin.ts.
  * O link pode dizer (`?o=instagram`); sem isso, o navegador do app ou a página anterior dizem. Nada pessoal é guardado:
  * a origem vai só com a contagem da visita, do clique e da conversa.
  */
@@ -46,7 +46,7 @@ function safeHost(url: string) {
 
 /** A origem desta visita, a mesma até a pessoa fechar a aba (navegar dentro da bio não muda). */
 export function visitOrigin(slug: string): Origin {
-  const key = `nexo-origin:${slug}`;
+  const key = `liame-origin:${slug}`;
   try {
     const saved = sessionStorage.getItem(key);
     if (isOrigin(saved)) return saved;

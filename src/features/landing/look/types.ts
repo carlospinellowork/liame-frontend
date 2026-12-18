@@ -1,7 +1,7 @@
 /**
  * Sistema de visual das bios: um tema é uma combinação pronta de fundo, cores, botões e letra. O dono pode
  * trocar cada parte ("Personalizar"), e o que ele muda fica em `settings.look` (espelho de LandingLookSchema
- * em nexo-backend/src/domain/landing/contract.ts).
+ * em liame-backend/src/domain/landing/contract.ts).
  */
 export const BG_TYPES = ["solid", "gradient", "mesh", "pattern", "image"] as const;
 export type BgType = (typeof BG_TYPES)[number];

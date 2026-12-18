@@ -483,7 +483,7 @@ export function LinkFields({ item, update }: { item: LinkItem; update: (patch: P
           <Field label="Cidade" required value={item.pixCity} max={MAX.pixCity} onChange={(pixCity) => update({ pixCity })} />
           <AmountField value={item.pixAmount} onChange={(pixAmount) => update({ pixAmount })} />
           <p className="flex gap-2 rounded-2xl bg-warning/14 p-3 text-[12px] leading-snug text-warning-strong">
-            <TriangleAlert size={14} className="mt-px shrink-0" />O dinheiro vai direto para a sua chave, sem taxa. O Nexo não confirma o pagamento: confira no seu banco.
+            <TriangleAlert size={14} className="mt-px shrink-0" />O dinheiro vai direto para a sua chave, sem taxa. O Liame não confirma o pagamento: confira no seu banco.
           </p>
         </>
       )}

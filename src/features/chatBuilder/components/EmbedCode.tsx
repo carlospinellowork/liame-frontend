@@ -6,7 +6,7 @@ import { API_ORIGIN } from "../../../api/instance";
 /** Código que o cliente cola no site para exibir o widget. */
 export function EmbedCode({ chatId }: { chatId: string }) {
   const [copied, setCopied] = useState(false);
-  const snippet = `<script src="${API_ORIGIN}/nexo-chat.js" data-id="${chatId}" async></script>`;
+  const snippet = `<script src="${API_ORIGIN}/liame-chat.js" data-id="${chatId}" async></script>`;
 
   const copy = async () => {
     await navigator.clipboard.writeText(snippet);

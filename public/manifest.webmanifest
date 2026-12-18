@@ -1,6 +1,6 @@
 {
-  "name": "Nexo",
-  "short_name": "Nexo",
+  "name": "Liame",
+  "short_name": "Liame",
   "description": "Sua bio que conversa e manda o cliente para o seu WhatsApp.",
   "lang": "pt-BR",
   "start_url": "/?origem=app",

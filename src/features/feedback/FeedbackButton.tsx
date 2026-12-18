@@ -57,7 +57,7 @@ export function FeedbackButton({ onOpen }: { onOpen?: () => void }) {
           </Button>
         }
       >
-        <p className="text-[14px] text-text-secondary">O Nexo está em testes. Conte o que achou, o que travou ou o que faltou. Tudo ajuda.</p>
+        <p className="text-[14px] text-text-secondary">O Liame está em testes. Conte o que achou, o que travou ou o que faltou. Tudo ajuda.</p>
         <div className="flex flex-col gap-1.5">
           <span className="text-[13px] font-semibold text-text-secondary">Nota (opcional)</span>
           <div className="grid grid-cols-5 gap-1.5" role="radiogroup" aria-label="Nota de 1 a 5">

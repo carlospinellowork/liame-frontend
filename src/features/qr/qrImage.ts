@@ -31,7 +31,7 @@ const fileName = (label: string, ext: string) =>
       .replace(/[̀-ͯ]/g, "")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "") || "nexo"
+      .replace(/^-|-$/g, "") || "liame"
   }.${ext}`;
 
 function save(href: string, name: string) {

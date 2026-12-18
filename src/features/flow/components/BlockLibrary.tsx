@@ -9,7 +9,7 @@ import { useFlowStore } from "../store/flow.store";
 
 export const DRAG_MIME = "application/reactflow";
 
-const COLLAPSED_KEY = "nexo:flow-blocks-collapsed";
+const COLLAPSED_KEY = "liame:flow-blocks-collapsed";
 function readCollapsed() {
   try {
     return localStorage.getItem(COLLAPSED_KEY) === "1";

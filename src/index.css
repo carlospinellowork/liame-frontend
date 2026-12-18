@@ -1,5 +1,5 @@
 @import "tailwindcss";
-/* Fontes do Nexo: Onest no texto, Bricolage Grotesque em títulos e números. A Inter fica só para as páginas dos clientes. */
+/* Fontes do Liame: Onest no texto, Bricolage Grotesque em títulos e números. A Inter fica só para as páginas dos clientes. */
 @import "@fontsource-variable/onest";
 @import "@fontsource-variable/bricolage-grotesque";
 @import "@fontsource-variable/inter";
@@ -8,7 +8,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Tokens do Nexo — mesma paleta do design (docs/VISAO.md): Roxo #6D4AFF + Amarelo #FFC400.
+ * Tokens do Liame — mesma paleta do design (docs/VISAO.md): Roxo #6D4AFF + Amarelo #FFC400.
  * Os nomes são semânticos; os valores mudam entre claro e escuro.
  */
 :root {
@@ -131,7 +131,7 @@
   --font-display: "Bricolage Grotesque Variable", "Onest Variable", -apple-system, "SF Pro Display", system-ui, sans-serif;
 
   /*
-   * Cantos do Nexo: mais justos que o padrão do Tailwind (o "arredondado em tudo" é o que dá cara de
+   * Cantos do Liame: mais justos que o padrão do Tailwind (o "arredondado em tudo" é o que dá cara de
    * template). Redefinidos aqui para valer em todas as telas sem trocar classe por classe.
    * Escala: md 8 · lg 10 · xl 12 · 2xl 14 · 3xl 16.
    */
@@ -181,7 +181,7 @@ body {
   box-shadow: var(--nx-shadow);
 }
 
-/* Customização do Driver.js para o Design System do Nexo */
+/* Customização do Driver.js para o Design System do Liame */
 .driver-popover {
   background-color: var(--nx-surface) !important;
   color: var(--nx-text) !important;
@@ -317,7 +317,7 @@ h1, h2, h3, .font-display {
   .nx-mesh-a, .nx-mesh-b, .nx-mesh-c { animation: none; }
 }
 
-/* ---------- Botão principal: volume, brilho que atravessa no hover e o fio amarelo do Nexo ---------- */
+/* ---------- Botão principal: volume, brilho que atravessa no hover e o fio amarelo do Liame ---------- */
 .nx-btn-primary {
   position: relative;
   isolation: isolate;
@@ -420,7 +420,7 @@ h1, h2, h3, .font-display {
 }
 
 /*
- * ---------- Barra de rolagem do Nexo ----------
+ * ---------- Barra de rolagem do Liame ----------
  * Fina, com o polegar arredondado na cor da marca e o trilho invisível, no painel inteiro.
  * Firefox e Chrome 121+ usam scrollbar-color; Safari usa as regras ::-webkit-scrollbar.
  */
@@ -450,10 +450,10 @@ h1, h2, h3, .font-display {
 .nx-phone-scroll::-webkit-scrollbar { display: none; }
 
 /*
- * ---------- Selo holográfico do Nexo ----------
+ * ---------- Selo holográfico do Liame ----------
  * Perolado iridescente (sem fundo roxo): duas camadas de cor girando em sentidos opostos, linhas finas de
  * difração, uma faixa de luz que atravessa e o reflexo que segue o ponteiro (--nx-mx/--nx-my, vindos do
- * componente NexoSeal). O N do Nexo fica em roxo com o amarelo brilhando por trás.
+ * componente LiameSeal). O N do Liame fica em roxo com o amarelo brilhando por trás.
  */
 @property --nx-holo-ang {
   syntax: "<angle>";
@@ -487,7 +487,7 @@ h1, h2, h3, .font-display {
 @keyframes nx-holo-spin { to { --nx-holo-ang: 360deg; } }
 @keyframes nx-holo-sweep { 0%, 15% { transform: translateX(-45%); } 60%, 100% { transform: translateX(45%); } }
 
-/* O N do Nexo: traço roxo por cima do brilho amarelo. */
+/* O N do Liame: traço roxo por cima do brilho amarelo. */
 .nx-nmark path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .nx-nmark .nx-n-glow { stroke: #ffc400; }
 .nx-nmark .nx-n-ink { stroke: #6d4aff; }

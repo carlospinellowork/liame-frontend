@@ -1,6 +1,6 @@
-# nexo-frontend
+# liame-frontend
 
-Painel do Nexo: React 19 + Vite 6 + TanStack Router (rotas por arquivo) + TanStack Query +
+Painel do Liame: React 19 + Vite 6 + TanStack Router (rotas por arquivo) + TanStack Query +
 Zustand + @xyflow/react + Tailwind 4 + better-auth client.
 Visão geral e contrato dos nós: `../CLAUDE.md`.
 
@@ -37,7 +37,7 @@ src/shared/                layout, ui (PromptDialog, Toaster/toast, ChatSelect, 
 src/shared/navigation.ts   menu do painel (NAV_GROUPS: Presença, Atendimento, Acompanhar, Criar); tela nova entra aqui. Detalhe de uma área vira aba (layout/ToolTabs), não item de menu. Conta, avisos, opinião, empresa e tema ficam em layout/AccountMenu
 src/shared/components/ui/tones.ts  cor dos ícones e destaques das áreas: desde 31/10/2026 é UMA cor só (o roxo da marca) para todas; não crie cor por área
 src/features/qr/           QR Codes: QrFormSheet (criar/editar por tipo), QrDetailSheet (baixar PNG/SVG, gráfico), PrintCard (@media print)
-src/shared/components/ui/Sheet.tsx  o modal do Nexo (único): centralizado no computador com a altura do conteúdo (até 86% da tela), sobe de baixo no celular; aceita onSubmit (vira <form>) e busy
+src/shared/components/ui/Sheet.tsx  o modal do Liame (único): centralizado no computador com a altura do conteúdo (até 86% da tela), sobe de baixo no celular; aceita onSubmit (vira <form>) e busy
 src/features/profile/      "conhecer você": UserAvatar (foto ou iniciais na cor), avatar.ts (cores), resizeImage (recorta 256 px em JPEG);
                            a tela é pages/boas-vindas.tsx (primeiro login; editar pelo avatar do menu, ?editar=1). GET/PUT /api/me
 src/pages/_app/conta.tsx    "Minha conta": trocar ou criar a senha e excluir a conta (exclusão apaga os espaços em que a pessoa está sozinha)
@@ -49,7 +49,7 @@ src/features/auth/         AuthShell (moldura das telas de acesso), IconInput, L
 
 ## Regras
 
-- **Nada de `<select>` nem de campo de data ou hora do navegador** (pedido do Carlos, 06/11/2026): use `Select`, `DatePicker`, `TimePicker` e `DateTimePicker` (`shared/components/ui`), no tema do Nexo, por cima dos modais e com teclado.
+- **Nada de `<select>` nem de campo de data ou hora do navegador** (pedido do Carlos, 06/11/2026): use `Select`, `DatePicker`, `TimePicker` e `DateTimePicker` (`shared/components/ui`), no tema do Liame, por cima dos modais e com teclado.
 - **Toda tela nova nasce com layout de celular e de computador** (regra do Carlos, 05/11/2026). Coluna estreita centralizada no
   computador não conta: use a largura com colunas, grades, calendários e animação. Olhe as duas larguras antes de terminar.
 - **O servidor é a fonte da verdade.** O Zustand guarda só preferências (workspace e chat
@@ -67,7 +67,7 @@ src/features/auth/         AuthShell (moldura das telas de acesso), IconInput, L
 - Conversas de teste usam `useSimulatorSession` (página do simulador e painel do editor).
 - Landing pages: `LandingRenderer` usa container queries (`@2xl:`, `@5xl:`), não `sm:`/`lg:`, para a
   prévia de celular funcionar. A página pública (`/p/$slug`) busca com `fetch` sem credenciais e
-  instala o widget real; botões de conversa chamam `window.NexoChat.open()`.
+  instala o widget real; botões de conversa chamam `window.LiameChat.open()`.
 
 ## Design system (premium, estilo iOS — ver `../docs/VISAO.md`)
 
@@ -100,7 +100,7 @@ src/features/auth/         AuthShell (moldura das telas de acesso), IconInput, L
 - **Densidade** (direção visual aprovada em 31/10/2026): espaços 4 · 6 · 8 · 12 · 16 · 20; cantos redefinidos no
   `@theme` (`rounded-md` 8, `lg` 10, `xl` 12, `2xl` 14, `3xl` 16); controles com 36 px no computador e 44 px no
   celular (`h-11 md:h-9`). Prefira `p-3`/`p-4` em cartões; `p-6` só em áreas de destaque.
-- **Botões**: `primary` (roxo com brilho e o fio amarelo do Nexo, classe `nx-btn-primary`), `gold` (só ações de
+- **Botões**: `primary` (roxo com brilho e o fio amarelo do Liame, classe `nx-btn-primary`), `gold` (só ações de
   crescimento: publicar, compartilhar; uma por tela), `secondary`, `outline`, `ghost`, `danger`. Não crie botões
   com classes soltas: use `Button`/`IconButton`.
 - **Ícones animados**: o ícone faz o seu gesto no hover do elemento com a classe `nx-anim` (o `Button` e os itens do
@@ -115,7 +115,7 @@ src/features/auth/         AuthShell (moldura das telas de acesso), IconInput, L
   Não desenhe celular à mão.
 - **Barra de rolagem**: personalizada no painel inteiro (`index.css`, tokens `--nx-scroll`). Dentro do `PhoneFrame` ela
   some, como no aparelho.
-- **Selo do Nexo** (`ui/NexoSeal.tsx`): `SealRosette` (logo; o `LogoMark` usa ela), `SealPill` ("feito com Nexo" no
-  rodapé das bios), `SealStamp` ("verificado pelo Nexo"). CSS holográfico em `index.css` (`.nx-holo`). O site
-  (`nexo-site/src/components/NexoSeal.tsx`) tem uma cópia: mude os dois juntos.
+- **Selo do Liame** (`ui/LiameSeal.tsx`): `SealRosette` (logo; o `LogoMark` usa ela), `SealPill` ("feito com Liame" no
+  rodapé das bios), `SealStamp` ("verificado pelo Liame"). CSS holográfico em `index.css` (`.nx-holo`). O site
+  (`liame-site/src/components/LiameSeal.tsx`) tem uma cópia: mude os dois juntos.
 - **Fundo vivo** (`features/auth/components/MeshBackground.tsx`): luzes da marca num canvas com grão; usado no login.

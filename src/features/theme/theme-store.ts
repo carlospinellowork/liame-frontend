@@ -33,7 +33,7 @@ export const useThemeStore = create<ThemeState>()(
       toggle: () => get().setPreference(get().resolved === "dark" ? "light" : "dark"),
     }),
     {
-      name: "nexo-theme",
+      name: "liame-theme",
       partialize: (s) => ({ preference: s.preference }),
       onRehydrateStorage: () => (state) => state?.setPreference(state.preference),
     },

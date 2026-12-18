@@ -6,7 +6,7 @@ import { useChatBuilderStore } from "../store/chat-builder-store";
 const RADIUS = { none: "10px", medium: "20px", full: "9999px" } as const;
 const ICONS = { default: MessageCircle, sparkles: Sparkles, message: Mail } as const;
 
-/** Prévia fiel ao widget real (nexo-backend/src/public/nexo-chat.js). Clique no botão para abrir/fechar. */
+/** Prévia fiel ao widget real (liame-backend/src/public/liame-chat.js). Clique no botão para abrir/fechar. */
 export function WidgetPreview() {
   const s = useChatBuilderStore((st) => st.draft);
   const [open, setOpen] = useState(true);

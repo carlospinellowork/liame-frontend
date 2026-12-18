@@ -10,19 +10,19 @@ import { trackClick } from "../trackClick";
 
 declare global {
   interface Window {
-    NexoChat?: { open: (prefill?: string) => void; close: () => void };
+    LiameChat?: { open: (prefill?: string) => void; close: () => void };
   }
 }
 
-/** Instala o widget real do Nexo (o mesmo script que as empresas colam no próprio site). */
+/** Instala o widget real do Liame (o mesmo script que as empresas colam no próprio site). */
 function useChatWidget(chatId: string | undefined) {
   useEffect(() => {
-    if (!chatId || document.querySelector("script[data-nexo-landing]")) return;
+    if (!chatId || document.querySelector("script[data-liame-landing]")) return;
     const script = document.createElement("script");
-    script.src = `${API_ORIGIN}/nexo-chat.js`;
+    script.src = `${API_ORIGIN}/liame-chat.js`;
     script.async = true;
     script.dataset.id = chatId;
-    script.dataset.nexoLanding = "";
+    script.dataset.liameLanding = "";
     document.body.appendChild(script);
   }, [chatId]);
 }
@@ -108,12 +108,12 @@ export function PublicLandingPage({ slug }: { slug: string }) {
         settings={page.settings}
         slug={page.slug}
         canAsk={!!page.chat}
-        onChat={() => (isBio && chatId && !failed && hasChatLink ? setOpened(true) : window.NexoChat?.open())}
+        onChat={() => (isBio && chatId && !failed && hasChatLink ? setOpened(true) : window.LiameChat?.open())}
         onAsk={(q) => {
           if (isBio && chatId && !failed && hasChatLink) {
             setOpened(true);
             setQuestion(q);
-          } else window.NexoChat?.open(q);
+          } else window.LiameChat?.open(q);
         }}
         journey={inPage ? journey : undefined}
         openStatus={page.openStatus}

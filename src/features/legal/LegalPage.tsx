@@ -9,7 +9,7 @@ export function LegalPage({ title, intro, sections, other }: { title: string; in
     <div className="min-h-dvh bg-bg-start">
       <header className="sticky top-0 z-10 border-b border-border-ui bg-[var(--nx-glass)] px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] backdrop-blur-2xl">
         <div className="mx-auto flex max-w-2xl items-center justify-between gap-3">
-          <Link to="/" aria-label="Voltar ao Nexo" className="flex items-center gap-2">
+          <Link to="/" aria-label="Voltar ao Liame" className="flex items-center gap-2">
             <ArrowLeft size={18} className="text-text-secondary" />
             <Logo size={26} />
           </Link>
@@ -22,7 +22,7 @@ export function LegalPage({ title, intro, sections, other }: { title: string; in
       <main className="mx-auto flex max-w-2xl flex-col gap-6 px-4 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-6 md:pt-10">
         <div className="flex flex-col gap-2">
           <h1 className="text-[28px] font-bold leading-tight tracking-tight text-text-primary md:text-[34px]">{title}</h1>
-          <p className="text-[13px] text-text-secondary">Atualizado em {LEGAL.updatedAt}. Nexo em fase de testes.</p>
+          <p className="text-[13px] text-text-secondary">Atualizado em {LEGAL.updatedAt}. Liame em fase de testes.</p>
           <p className="text-[15.5px] leading-relaxed text-text-primary">{intro}</p>
         </div>
 

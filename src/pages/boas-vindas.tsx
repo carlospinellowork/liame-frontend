@@ -184,7 +184,7 @@ function WelcomePage() {
               finishOnboarding: true,
             },
       );
-      if (!skip) toast.success(editar ? "Perfil atualizado." : "Prontinho! O Nexo já está com a sua cara.");
+      if (!skip) toast.success(editar ? "Perfil atualizado." : "Prontinho! O Liame já está com a sua cara.");
       navigate({ to: "/" });
     } catch (err) {
       toast.error(apiErrorMessage(err, "Não foi possível salvar agora. Tente de novo."));
@@ -299,7 +299,7 @@ function WelcomePage() {
     ? ["Vamos nos conhecer", "Conte do seu negócio", "Onde você já está?", "O que você quer agora?"]
     : ["Vamos nos conhecer"];
   const subtitles = canEditBusiness
-    ? ["Escolha a sua foto ou as iniciais com uma cor.", "Assim o Nexo já sugere os textos e o visual certos.", "Marque tudo o que você usa hoje.", "O Início mostra o próximo passo a partir disso."]
+    ? ["Escolha a sua foto ou as iniciais com uma cor.", "Assim o Liame já sugere os textos e o visual certos.", "Marque tudo o que você usa hoje.", "O Início mostra o próximo passo a partir disso."]
     : ["Escolha a sua foto ou as iniciais com uma cor."];
 
   const skip = !editar && (

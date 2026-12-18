@@ -22,7 +22,7 @@ interface SheetProps {
 const WIDTHS = { sm: "md:w-[380px]", md: "md:w-[440px]", lg: "md:w-[520px]", xl: "md:w-[720px]" } as const;
 
 /**
- * Modal do Nexo (único para o painel inteiro). No computador fica centralizado e tem a altura do
+ * Modal do Liame (único para o painel inteiro). No computador fica centralizado e tem a altura do
  * conteúdo, até 86% da tela; passou disso, só o meio rola e o cabeçalho e o rodapé ficam fixos.
  * No celular sobe de baixo (bottom sheet). Fecha com Esc, no X ou tocando fora.
  */

@@ -4,9 +4,9 @@ import type { LandingTheme, LinkItem } from "../landing/contract";
 import { AUDIENCE_PRESETS, type AudiencePreset, type BioAudience } from "./presets";
 
 /*
- * Kits por nicho: o Nexo serve qualquer público, mas estes ganham atenção especial. Cada kit traz o botão do WhatsApp
+ * Kits por nicho: o Liame serve qualquer público, mas estes ganham atenção especial. Cada kit traz o botão do WhatsApp
  * com a mensagem certa para o nicho (o pedido chega pronto), as perguntas que esse público recebe, os textos de
- * exemplo e os temas que combinam. Mesma lista de ids em nexo-backend/src/domain/landing/contract.ts (BIO_KITS).
+ * exemplo e os temas que combinam. Mesma lista de ids em liame-backend/src/domain/landing/contract.ts (BIO_KITS).
  */
 
 export const BIO_KITS = ["beleza", "barbearia", "saude", "comida", "servicos", "aulas", "artista", "influencer"] as const;

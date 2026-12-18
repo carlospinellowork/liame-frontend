@@ -6,14 +6,14 @@ import { buildPixPayload } from "../pix";
 
 interface PixDialogProps {
   item: LinkItem;
-  /** Classes da paleta da página (o painel segue o tema do cliente, não o do Nexo). */
+  /** Classes da paleta da página (o painel segue o tema do cliente, não o do Liame). */
   cardClass: string;
   mutedClass: string;
   buttonClass: string;
   onClose: () => void;
 }
 
-/** Painel do Pix: QR Code e "copia e cola" gerados no navegador. O Nexo não vê nem confirma o pagamento. */
+/** Painel do Pix: QR Code e "copia e cola" gerados no navegador. O Liame não vê nem confirma o pagamento. */
 export function PixDialog({ item, cardClass, mutedClass, buttonClass, onClose }: PixDialogProps) {
   const payload = buildPixPayload({ key: item.pixKey ?? "", name: item.pixName ?? "", city: item.pixCity ?? "", amount: item.pixAmount });
   const [qr, setQr] = useState("");
@@ -69,7 +69,7 @@ export function PixDialog({ item, cardClass, mutedClass, buttonClass, onClose }:
               </button>
             </div>
             <p className={`flex gap-2 text-[12px] leading-snug ${mutedClass}`}>
-              <Info size={14} className="mt-px shrink-0" />O pagamento vai direto para quem criou esta página. O Nexo não confirma nem acompanha o Pix.
+              <Info size={14} className="mt-px shrink-0" />O pagamento vai direto para quem criou esta página. O Liame não confirma nem acompanha o Pix.
             </p>
           </>
         ) : (

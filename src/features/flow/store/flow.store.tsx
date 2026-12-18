@@ -251,7 +251,7 @@ export const useFlowStore = create<FlowState>()(
       };
     },
     {
-      name: "nexo-flow-editor",
+      name: "liame-flow-editor",
       // Só a preferência de qual chat estava aberto; o conteúdo vem sempre do servidor.
       partialize: (s) => ({ selectedChatId: s.selectedChatId }),
     },

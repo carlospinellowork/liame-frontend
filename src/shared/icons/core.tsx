@@ -1,9 +1,9 @@
 /**
- * Ícones do Nexo: MingCute Icon (https://www.mingcute.com, licença Apache 2.0), com traço arredondado no estilo
+ * Ícones do Liame: MingCute Icon (https://www.mingcute.com, licença Apache 2.0), com traço arredondado no estilo
  * dos ícones do iPhone. Cada ícone tem o contorno (padrão) e o preenchido (`filled`), usado no item ativo do menu.
  *
  * GERADO por um script a partir de @iconify-json/mingcute: para incluir um ícone, adicione o nome no mapa do
- * script e gere de novo (ver docs/ICONES.md no repositório nexo). Os nomes seguem os do Lucide, que o Nexo usava antes.
+ * script e gere de novo (ver docs/ICONES.md no repositório liame). Os nomes seguem os do Lucide, que o Liame usava antes.
  */
 import { forwardRef, type ForwardRefExoticComponent, type RefAttributes, type SVGProps } from "react";
 

@@ -1,9 +1,9 @@
 """
-Gera os ícones do Nexo (MingCute, contorno + preenchido), um arquivo por ícone, mais o index.ts.
+Gera os ícones do Liame (MingCute, contorno + preenchido), um arquivo por ícone, mais o index.ts.
 
-Uso (no nexo-frontend):
+Uso (no liame-frontend):
   python3 scripts/icons/gen.py node_modules/@iconify-json/mingcute/icons.json src/shared/icons/index.tsx NomeNovo,OutroNome
-No site (nexo/nexo-site), troque o destino por src/components/icons/index.tsx.
+No site (liame/liame-site), troque o destino por src/components/icons/index.tsx.
 
 Os ícones que já existem em <destino>/i continuam. Para um ícone novo, ponha o nome (estilo Lucide) e o nome da
 MingCute no MAP abaixo (veja os nomes em https://www.mingcute.com) e rode de novo.
@@ -61,11 +61,11 @@ new = [n for n in used if n not in existing]
 missing = [n for n in new if f'{MAP[n]}-line' not in D or f'{MAP[n]}-fill' not in D]
 if missing: sys.exit('faltando: ' + ', '.join(f'{n}->{MAP[n]}' for n in missing))
 head = """/**
- * Ícones do Nexo: MingCute Icon (https://www.mingcute.com, licença Apache 2.0), com traço arredondado no estilo
+ * Ícones do Liame: MingCute Icon (https://www.mingcute.com, licença Apache 2.0), com traço arredondado no estilo
  * dos ícones do iPhone. Cada ícone tem o contorno (padrão) e o preenchido (`filled`), usado no item ativo do menu.
  *
  * GERADO por um script a partir de @iconify-json/mingcute: para incluir um ícone, adicione o nome no mapa do
- * script e gere de novo (ver docs/ICONES.md no repositório nexo). Os nomes seguem os do Lucide, que o Nexo usava antes.
+ * script e gere de novo (ver docs/ICONES.md no repositório liame). Os nomes seguem os do Lucide, que o Liame usava antes.
  */
 import { forwardRef, type ForwardRefExoticComponent, type RefAttributes, type SVGProps } from "react";
 

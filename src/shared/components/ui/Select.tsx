@@ -26,7 +26,7 @@ interface SelectProps<T extends string | number> {
   bare?: boolean;
 }
 
-/** O seletor do Nexo: no tema do painel, com teclado (setas, Enter, Esc e digitar para procurar). */
+/** O seletor do Liame: no tema do painel, com teclado (setas, Enter, Esc e digitar para procurar). */
 export function Select<T extends string | number>({ value, onChange, options, id, label, placeholder = "Selecione", disabled, className = "", bare }: SelectProps<T>) {
   const trigger = useRef<HTMLButtonElement>(null);
   const list = useRef<HTMLDivElement>(null);

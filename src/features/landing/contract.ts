@@ -1,6 +1,6 @@
 import type { JourneySpec } from "../bio/journey";
 /**
- * Contrato das landing pages — espelho de nexo-backend/src/domain/landing/contract.ts.
+ * Contrato das landing pages — espelho de liame-backend/src/domain/landing/contract.ts.
  * O backend valida (Zod); aqui ficam os tipos e os limites usados nos campos do editor.
  */
 
@@ -231,7 +231,7 @@ export interface LandingPageSettings {
   look?: LandingLook;
   /** page = landing page completa; bio = link na bio */
   layout?: "page" | "bio";
-  /** Selo "feito com Nexo" na bio. Hoje sempre aparece; planos futuros poderão desligar. */
+  /** Selo "feito com Liame" na bio. Hoje sempre aparece; planos futuros poderão desligar. */
   showBadge?: boolean;
   /** A bio abre direto na conversa com o bot (jornada), com um toque para ver todos os links. */
   journeyFirst?: boolean;

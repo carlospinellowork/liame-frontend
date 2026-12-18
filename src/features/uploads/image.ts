@@ -2,7 +2,7 @@ import { API_ORIGIN } from "../../api/instance";
 
 const UPLOADED = /^\/api\/public\/images\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
-/** Endereço de imagem que as páginas mostram: https ou foto enviada ao Nexo (espelho de domain/images.ts da API). */
+/** Endereço de imagem que as páginas mostram: https ou foto enviada ao Liame (espelho de domain/images.ts da API). */
 export const isImageUrl = (u: string | null | undefined): u is string => typeof u === "string" && (/^https:\/\/\S+$/.test(u) || UPLOADED.test(u));
 export const isUploadedImage = (u: string | null | undefined) => typeof u === "string" && UPLOADED.test(u);
 

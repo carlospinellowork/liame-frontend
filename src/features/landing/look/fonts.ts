@@ -2,7 +2,7 @@ import type { FontId } from "./types";
 
 /**
  * Letras das bios. Só a Inter vem no pacote do painel; as outras são baixadas quando uma bio (ou a galeria
- * de temas) usa (arquivos do próprio Nexo, sem Google Fonts: nenhum dado do visitante vai para terceiros).
+ * de temas) usa (arquivos do próprio Liame, sem Google Fonts: nenhum dado do visitante vai para terceiros).
  */
 export const FONTS: Record<FontId, { label: string; family: string; load?: () => Promise<unknown> }> = {
   inter: { label: "Moderna", family: "'Inter Variable', Inter, system-ui, sans-serif" },

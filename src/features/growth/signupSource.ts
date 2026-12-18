@@ -1,8 +1,8 @@
 /*
- * Como a conta chegou ao Nexo (Etapa 17). O site manda `?via=selo|reserva|indicacao|site&ref=<bio>` para o login; o
+ * Como a conta chegou ao Liame (Etapa 17). O site manda `?via=selo|reserva|indicacao|site&ref=<bio>` para o login; o
  * painel guarda isso no aparelho e manda uma vez depois do cadastro (o servidor só grava em conta nova).
  */
-const KEY = "nexo_signup_source";
+const KEY = "liame_signup_source";
 const VIAS = ["selo", "reserva", "indicacao", "site"] as const;
 export type SignupVia = (typeof VIAS)[number];
 export interface SignupSource {

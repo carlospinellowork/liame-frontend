@@ -41,7 +41,7 @@ export function PlanSheet({ open, onClose }: { open: boolean; onClose: () => voi
         </p>
         {TRIAL && !me?.workspace.billing && (
           <p className="rounded-2xl bg-primary/10 px-4 py-3 text-[14.5px] leading-snug text-text-primary">
-            O Nexo está em testes: <b>tudo está liberado</b>, inclusive o Pro. Quando a cobrança começar, quem já usa ganha o preço de fundador. Conte o que achou em <b>Dar opinião</b>.
+            O Liame está em testes: <b>tudo está liberado</b>, inclusive o Pro. Quando a cobrança começar, quem já usa ganha o preço de fundador. Conte o que achou em <b>Dar opinião</b>.
           </p>
         )}
         <section className="flex flex-col gap-2">

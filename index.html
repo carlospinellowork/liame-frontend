@@ -15,12 +15,12 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="Nexo" />
-    <title>Nexo — Sua empresa no digital</title>
+    <meta name="apple-mobile-web-app-title" content="Liame" />
+    <title>Liame — Sua empresa no digital</title>
     <script>
       // Aplica o tema antes do primeiro paint (evita piscar branco no modo escuro).
       try {
-        var pref = (JSON.parse(localStorage.getItem("nexo-theme") || "{}").state || {}).preference || "system";
+        var pref = (JSON.parse(localStorage.getItem("liame-theme") || "{}").state || {}).preference || "system";
         var dark = pref === "dark" || (pref === "system" && matchMedia("(prefers-color-scheme: dark)").matches);
         if (dark) document.documentElement.classList.add("dark");
       } catch (e) {}

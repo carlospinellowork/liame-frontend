@@ -1,5 +1,5 @@
 /**
- * Contrato do fluxo — espelho de nexo-backend/src/domain/flow/contract.ts.
+ * Contrato do fluxo — espelho de liame-backend/src/domain/flow/contract.ts.
  * Os campos de `data` gravados aqui são exatamente os que o motor do backend executa.
  */
 

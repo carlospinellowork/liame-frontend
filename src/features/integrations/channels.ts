@@ -41,7 +41,7 @@ export const CHANNELS: ChannelDefinition[] = [
         secret: true,
         hint: "Use um token permanente de Usuário do Sistema (o token temporário expira em 24h).",
       },
-      { key: "wabaId", label: "WhatsApp Business Account ID", placeholder: "Ex.: 102290129340398", optional: true, hint: "Necessário para o Nexo receber as mensagens desse número." },
+      { key: "wabaId", label: "WhatsApp Business Account ID", placeholder: "Ex.: 102290129340398", optional: true, hint: "Necessário para o Liame receber as mensagens desse número." },
     ],
     steps: [
       "Acesse developers.facebook.com, crie (ou abra) um app do tipo Empresa e adicione o produto WhatsApp.",
@@ -69,7 +69,7 @@ export const CHANNELS: ChannelDefinition[] = [
     ],
     steps: [
       "A conta do Instagram precisa ser Profissional (Empresa ou Criador de conteúdo).",
-      "No app Meta do Nexo, adicione o produto Instagram e escolha API com Login do Instagram.",
+      "No app Meta do Liame, adicione o produto Instagram e escolha API com Login do Instagram.",
       "Gere um token para a conta com as permissões instagram_business_basic e instagram_business_manage_messages.",
       "No app do Instagram, abra Configurações, depois Mensagens, e ative Permitir acesso às mensagens.",
     ],

@@ -208,7 +208,7 @@ function DetailBody({ qr, onEdit, onDeleted, canManage }: { qr: QrCode; onEdit: 
           {confirmDelete ? (
             <div role="alert" className="flex flex-col gap-2 rounded-2xl bg-danger/10 p-3">
               <p className="text-[14px] font-semibold leading-snug text-danger-strong">
-                Apagar de vez? {isWifi ? "O impresso continua conectando na rede, mas o QR some do Nexo." : "Quem ler um QR impresso vai ver que ele foi desativado."}
+                Apagar de vez? {isWifi ? "O impresso continua conectando na rede, mas o QR some do Liame." : "Quem ler um QR impresso vai ver que ele foi desativado."}
               </p>
               <div className="grid grid-cols-2 gap-2">
                 <Button size="lg" variant="ghost" onClick={() => setConfirmDelete(false)} className="w-full">
@@ -285,7 +285,7 @@ function WifiInfo({ qr }: { qr: Extract<QrCode, { kind: "wifi" }> }) {
       <p className="flex items-start gap-2 text-[14px] leading-snug text-warning-strong">
         <Info size={17} className="mt-0.5 shrink-0" />
         <span>
-          <strong className="font-semibold">QR fixo: não conta leituras.</strong> O celular lê a rede direto, sem passar pelo Nexo. Trocar a senha do Wi-Fi exige imprimir de novo.
+          <strong className="font-semibold">QR fixo: não conta leituras.</strong> O celular lê a rede direto, sem passar pelo Liame. Trocar a senha do Wi-Fi exige imprimir de novo.
         </span>
       </p>
       <dl className="grid grid-cols-2 gap-2 text-[13px]">

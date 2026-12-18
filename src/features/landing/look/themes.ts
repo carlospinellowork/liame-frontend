@@ -1,7 +1,7 @@
 import type { Background, BgPattern, ButtonShape, ButtonStyle, FontId, ThemeCategory, ThemeDef } from "./types";
 
 /*
- * Temas prontos das bios. Os ids ficam iguais em nexo-backend/src/domain/landing/themes.ts (a API valida o tema).
+ * Temas prontos das bios. Os ids ficam iguais em liame-backend/src/domain/landing/themes.ts (a API valida o tema).
  * Para criar um tema: acrescente aqui e o id lá. Nada de nome ou logotipo de marca: "Playlist" lembra um app de
  * música, "Boneca" o rosa-choque, sem copiar ninguém.
  */
@@ -38,7 +38,7 @@ const glassLight = "rgb(255 255 255 / 0.16)";
 const glassLine = "rgb(255 255 255 / 0.3)";
 
 export const THEMES: ThemeDef[] = [
-  // Clássicos (os quatro primeiros temas do Nexo; servem também para as landing pages)
+  // Clássicos (os quatro primeiros temas do Liame; servem também para as landing pages)
   theme("midnight-dark", "Meia-noite", "Escuro com destaque roxo", "classicos", solid("#090D16"),
     { text: "#F1F5F9", muted: "#94A3B8", accent: "#A78BFA", card: "#0F172A", border: "#1E293B", star: "#A78BFA" },
     btn("#0F172A", "#E2E8F0", "filled", "rounded"), cta("linear-gradient(90deg,#0A6CFF,#7C5CFF)", "#FFFFFF"), "inter"),

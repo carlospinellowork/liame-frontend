@@ -199,7 +199,7 @@ export function QrFormSheet({ open, onClose, editing, initialKind, onSaved }: Qr
           )}
           {kind === "wifi" && (
             <Notice icon={Lock} tone="warning">
-              QR fixo: o celular lê a rede direto, sem passar pelo Nexo, então não conta leituras. Se trocar a senha do Wi-Fi, imprima de novo.
+              QR fixo: o celular lê a rede direto, sem passar pelo Liame, então não conta leituras. Se trocar a senha do Wi-Fi, imprima de novo.
             </Notice>
           )}
 
@@ -261,7 +261,7 @@ function KindPicker({ value, onPick, disabled }: { value: QrKind | null; onPick:
       </div>
       <p className="flex items-start gap-2 text-[13px] leading-snug text-text-secondary">
         <Info size={15} className="mt-0.5 shrink-0" />
-        Todos, menos o Wi-Fi, são dinâmicos: dá para trocar o destino depois sem reimprimir, e o Nexo conta as leituras.
+        Todos, menos o Wi-Fi, são dinâmicos: dá para trocar o destino depois sem reimprimir, e o Liame conta as leituras.
       </p>
     </div>
   );

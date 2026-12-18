@@ -1,4 +1,4 @@
-/** Espelho do contrato da jornada (nexo-backend/src/domain/bio/journey.ts): tipos e limites. */
+/** Espelho do contrato da jornada (liame-backend/src/domain/bio/journey.ts): tipos e limites. */
 export type JourneyTemplateKey = "agendar" | "pedir" | "orcamento" | "contratar" | "duvida" | "produto";
 export type JourneyStepKind = "choice" | "text" | "name" | "phone" | "booking";
 

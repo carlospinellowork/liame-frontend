@@ -1,5 +1,5 @@
 /**
- * Cor das áreas do painel. Decisão de 31/10/2026: o Nexo usa UMA cor (o roxo da marca) em ícones, chips e
+ * Cor das áreas do painel. Decisão de 31/10/2026: o Liame usa UMA cor (o roxo da marca) em ícones, chips e
  * destaques de todas as áreas, em vez de uma cor por área. Os nomes dos tons continuam existindo só para
  * não quebrar quem os usa; todos apontam para a mesma classe. Cores de estado (sucesso, aviso, erro) não
  * são tons de área: use Badge/success/warning/danger.

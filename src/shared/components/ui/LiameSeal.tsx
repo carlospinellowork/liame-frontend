@@ -25,18 +25,18 @@ function resetPointer(e: PointerEvent<HTMLElement>) {
 }
 const holoHandlers = { onPointerMove: followPointer, onPointerLeave: resetPointer };
 
-/** O N do Nexo: roxo com o amarelo brilhando por trás. */
+/** O L do Liame: roxo com o amarelo brilhando por trás. */
 export function NMark({ size, ink = 3, glow = 6 }: { size: number; ink?: number; glow?: number }) {
   return (
     <svg className="nx-nmark" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-      <path className="nx-n-glow" d="M5 19V5l14 14V5" strokeWidth={glow} />
-      <path className="nx-n-ink" d="M5 19V5l14 14V5" strokeWidth={ink} />
+      <path className="nx-n-glow" d="M7 5v14h10" strokeWidth={glow} />
+      <path className="nx-n-ink" d="M7 5v14h10" strokeWidth={ink} />
     </svg>
   );
 }
 
 /**
- * A · Roseta: o símbolo da marca (logo do painel, favicon, ícone do app). Holográfico perolado com o N no meio.
+ * A · Roseta: o símbolo da marca (logo do painel, favicon, ícone do app). Holográfico perolado com o L no meio.
  * Em tamanhos pequenos (< 24 px) a borda recortada some e vira um círculo, para continuar legível.
  */
 export function SealRosette({ size = 36, className = "", label }: { size?: number; className?: string; label?: string }) {
@@ -61,13 +61,13 @@ export function SealRosette({ size = 36, className = "", label }: { size?: numbe
   );
 }
 
-/** B · Pílula "feito com Nexo": rodapé das bios e páginas. */
+/** B · Pílula "feito com Liame": rodapé das bios e páginas. */
 export function SealPill({ href, onClick, className = "" }: { href?: string; onClick?: () => void; className?: string }) {
   const content = (
     <>
       <SealRosette size={24} />
       <span>
-        feito com <b className="font-bold">Nexo</b>
+        feito com <b className="font-bold">Liame</b>
       </span>
     </>
   );
@@ -88,7 +88,7 @@ export function SealPill({ href, onClick, className = "" }: { href?: string; onC
   return <span className={cls}>{content}</span>;
 }
 
-/** C · Carimbo "Verificado pelo Nexo": relatório de campanha e mídia kit. */
+/** C · Carimbo "Verificado pelo Liame": relatório de campanha e mídia kit. */
 export function SealStamp({ className = "" }: { className?: string }) {
   return (
     <span
@@ -100,7 +100,7 @@ export function SealStamp({ className = "" }: { className?: string }) {
       </span>
       <span className="flex flex-col">
         <span className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-[#5d5875]">Verificado</span>
-        <b className="text-[13px] font-extrabold leading-tight text-[#6d4aff]">pelo Nexo</b>
+        <b className="text-[13px] font-extrabold leading-tight text-[#6d4aff]">pelo Liame</b>
       </span>
     </span>
   );

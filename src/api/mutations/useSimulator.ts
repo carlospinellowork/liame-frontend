@@ -1,7 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
 import { api } from "../instance";
 
-/** Mensagem enviada pelo motor (mesmo formato de nexo-backend/src/domain/flow/engine.ts). */
+/** Mensagem enviada pelo motor (mesmo formato de liame-backend/src/domain/flow/engine.ts). */
 export type OutboundMessage =
   | { type: "text"; text: string }
   | { type: "image"; url: string; caption?: string }

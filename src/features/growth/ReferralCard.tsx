@@ -6,10 +6,10 @@ import { toast } from "../../shared/components/ui/toast-store";
 import { Check, Copy, Users } from "../../shared/icons";
 import { useWorkspaceStore } from "../workspaces/store/workspace-store";
 
-const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://nexo.app";
+const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://liame.app";
 
 /**
- * Indique o Nexo (Etapa 17): o link de indicação é o site com a bio do dono como referência. Quem cria a conta por ele
+ * Indique o Liame (Etapa 17): o link de indicação é o site com a bio do dono como referência. Quem cria a conta por ele
  * conta aqui. Só aparece com a bio criada (a bio é o código da indicação).
  */
 export function ReferralCard() {
@@ -37,7 +37,7 @@ export function ReferralCard() {
         <Users size={22} />
       </span>
       <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-        <h2 className="text-[15px] font-bold text-text-primary">Indique o Nexo para outro negócio</h2>
+        <h2 className="text-[15px] font-bold text-text-primary">Indique o Liame para outro negócio</h2>
         <p className="text-[13.5px] leading-snug text-text-secondary">
           Quem criar a conta pelo seu link conta como sua indicação. Quando a cobrança começar, cada negócio indicado vale 1 mês de Pro para você.
         </p>

@@ -75,7 +75,7 @@ function RequestLinkForm() {
       <div className={panelClass}>
         <CircleCheck size={36} className="text-success-strong" />
         <Heading title="Confira seu e-mail">
-          Se <strong className="font-semibold text-text-primary">{email}</strong> tiver conta no Nexo, o link chega em instantes. Ele vale por 1 hora. Olhe também a caixa de spam.
+          Se <strong className="font-semibold text-text-primary">{email}</strong> tiver conta no Liame, o link chega em instantes. Ele vale por 1 hora. Olhe também a caixa de spam.
         </Heading>
         <BackToLogin />
       </div>

@@ -214,7 +214,7 @@ export function DayPanel({ agenda, date, direction, activeId, onActive, onSetup,
               <div className="flex flex-col gap-2 rounded-2xl border border-border-ui/70 p-4">
                 <p className="text-[15px] font-semibold text-text-primary">{canManage ? "Comece pelos seus serviços" : "A agenda ainda não tem serviços"}</p>
                 <p className="text-[14px] leading-snug text-text-secondary">
-                  {canManage ? "Diga o que você atende e quanto tempo leva. O Nexo calcula os horários livres sozinho." : "Quem administra a conta cadastra os serviços. Depois disso, as reservas aparecem aqui."}
+                  {canManage ? "Diga o que você atende e quanto tempo leva. O Liame calcula os horários livres sozinho." : "Quem administra a conta cadastra os serviços. Depois disso, as reservas aparecem aqui."}
                 </p>
                 {canManage && (
                   <Button className="mt-1 h-11 self-start md:h-9" onClick={onSetup}>

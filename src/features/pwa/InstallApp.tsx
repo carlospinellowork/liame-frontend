@@ -4,11 +4,11 @@ import { Button } from "../../shared/components/ui/Button";
 import { Sheet } from "../../shared/components/ui/Sheet";
 import { usePwaInstall } from "./usePwaInstall";
 
-const DISMISS_KEY = "nexo-install-dismissed";
+const DISMISS_KEY = "liame-install-dismissed";
 
 function IosSteps({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
-    <Sheet open={open} title="Instalar o Nexo no iPhone" onClose={onClose} width="sm">
+    <Sheet open={open} title="Instalar o Liame no iPhone" onClose={onClose} width="sm">
       <ol className="flex flex-col gap-3 text-[14.5px] text-text-primary">
         <li className="flex items-center gap-3">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-primary/12 text-primary">
@@ -30,7 +30,7 @@ function IosSteps({ open, onClose }: { open: boolean; onClose: () => void }) {
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-primary/12 text-primary">
             <Smartphone size={18} />
           </span>
-          <span>Abra o Nexo pelo ícone: ele abre em tela cheia, como um app.</span>
+          <span>Abra o Liame pelo ícone: ele abre em tela cheia, como um app.</span>
         </li>
       </ol>
     </Sheet>
@@ -82,7 +82,7 @@ export function InstallCard() {
         <Smartphone size={20} />
       </span>
       <span className="flex min-w-0 flex-1 flex-col">
-        <span className="text-[14px] font-semibold text-text-primary">Nexo na tela inicial</span>
+        <span className="text-[14px] font-semibold text-text-primary">Liame na tela inicial</span>
         <span className="text-[12.5px] text-text-secondary">Abre como app e avisa quando chega cliente.</span>
       </span>
       <Button size="sm" onClick={async () => ((await pwa.install()) === "ios" ? setSteps(true) : undefined)}>

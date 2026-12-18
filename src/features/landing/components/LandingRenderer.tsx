@@ -1,7 +1,7 @@
 import { ArrowLeft, Behance, CheckCircle2, ChevronDown, Discord, Facebook, Github, Globe, type IconComponent, Instagram, Link2, Linkedin, Pinterest, Telegram, Threads, XSocial, MessageCircle, Music2, Phone, QrCode, Search, ShoppingBag, Sparkles, Spotify, Star, WhatsApp, X, Youtube } from "../../../shared/icons";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useId, useRef, useState } from "react";
-import { SealPill } from "../../../shared/components/ui/NexoSeal";
+import { SealPill } from "../../../shared/components/ui/LiameSeal";
 import type { HeroData, LandingPageSettings, LandingSection, LandingTheme, LinkItem, LinkKind, OpenStatus, ProductItem } from "../contract";
 import { isSocialKind } from "../contract";
 import { AnimatedIcon } from "../AnimatedIcon";
@@ -26,7 +26,7 @@ interface LandingRendererProps {
   settings?: LandingPageSettings;
   /** Botões de conversa: abrem o chat do bot vinculado. */
   onChat: () => void;
-  /** Endereço da página (usado no selo "feito com Nexo"). */
+  /** Endereço da página (usado no selo "feito com Liame"). */
   slug?: string;
   /** Há bot vinculado: libera "Perguntar ao assistente" na busca da bio. */
   canAsk?: boolean;
@@ -296,7 +296,7 @@ function PageRenderer({ title, theme, sections, settings, onChat }: LandingRende
                     )}
                     <div className="flex flex-col gap-1">
                       {d.copyright && <p className={`text-[13px] ${t.muted}`}>{d.copyright}</p>}
-                      {/* Os visitantes podem deixar dados no chat: link para a política do Nexo (operador). */}
+                      {/* Os visitantes podem deixar dados no chat: link para a política do Liame (operador). */}
                       <a href="/privacidade" target="_blank" rel="noopener" className={`text-[12px] underline-offset-2 hover:underline ${t.muted}`}>
                         Privacidade
                       </a>
@@ -425,7 +425,7 @@ function ProductCard({ product, t, onClick }: { product: ProductItem; t: Palette
   );
 }
 
-const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://nexo.app";
+const SITE_URL: string = import.meta.env.VITE_SITE_URL ?? "https://liame.app";
 
 /** Link na bio: coluna estreita para o celular, com busca, links, produtos, Pix e o bot. */
 function BioRenderer({ title, theme, sections, settings, slug, canAsk, onChat, onAsk, onItemClick, onEditSelect, editSelectedId, journey, openStatus }: LandingRendererProps) {
@@ -639,7 +639,7 @@ function BioRenderer({ title, theme, sections, settings, slug, canAsk, onChat, o
         <div className={`mt-auto flex flex-col items-center gap-2 pt-12 ${hasJourney ? "@4xl:col-start-1 @4xl:row-start-2 @4xl:mt-0 @4xl:pt-8" : ""}`}>
           {footer?.companyName && <span className={`text-[12px] font-semibold ${t.muted}`}>{footer.companyName}</span>}
           {showBadge && <SealPill href={`${SITE_URL}?via=selo&ref=${encodeURIComponent(slug ?? "")}`} className="my-2" />}
-          {/* Os visitantes podem deixar dados no chat: link para a política do Nexo (operador). */}
+          {/* Os visitantes podem deixar dados no chat: link para a política do Liame (operador). */}
           <a href="/privacidade" target="_blank" rel="noopener" className={`inline-flex min-h-8 items-center px-2 text-[12px] underline-offset-2 hover:underline ${t.muted}`}>
             Privacidade
           </a>

@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { type Gesture, gestureFor } from "./gestures";
 
 /**
- * primary: ação principal da tela (roxo com o fio amarelo do Nexo).
+ * primary: ação principal da tela (roxo com o fio amarelo do Liame).
  * gold: ação de crescimento (publicar, compartilhar). Uma por tela, no máximo.
  * secondary: ação de apoio, suave. outline / ghost: neutras. danger: destrutiva.
  */
@@ -37,7 +37,7 @@ interface ButtonProps extends Omit<HTMLMotionProps<"button">, "children"> {
   children?: ReactNode;
 }
 
-/** Botão padrão do Nexo: aperto com mola ao tocar e ícone que faz o seu gesto no hover. */
+/** Botão padrão do Liame: aperto com mola ao tocar e ícone que faz o seu gesto no hover. */
 export function Button({ variant = "primary", size = "md", icon: Icon, gesture, loading, children, className = "", disabled, ...rest }: ButtonProps) {
   const iconSize = size === "lg" ? 18 : size === "sm" ? 14 : 16;
   return (

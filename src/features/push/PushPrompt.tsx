@@ -5,7 +5,7 @@ import { Button } from "../../shared/components/ui/Button";
 import { toast } from "../../shared/components/ui/toast-store";
 import { usePush } from "./usePush";
 
-const DISMISS_KEY = "nexo-push-dismissed";
+const DISMISS_KEY = "liame-push-dismissed";
 
 const failed = (err: unknown) => toast.error(apiErrorMessage(err, "Não foi possível ligar os avisos neste aparelho."));
 
@@ -35,7 +35,7 @@ export function PushCard() {
       </span>
       <span className="flex min-w-0 flex-1 flex-col">
         <span className="text-[14px] font-semibold text-text-primary">Ser avisado na hora</span>
-        <span className="text-[12.5px] text-text-secondary">Quando alguém reservar ou for para o seu WhatsApp, o Nexo te avisa neste aparelho.</span>
+        <span className="text-[12.5px] text-text-secondary">Quando alguém reservar ou for para o seu WhatsApp, o Liame te avisa neste aparelho.</span>
       </span>
       <Button size="sm" loading={push.busy} onClick={() => push.enable().catch(failed)}>
         Ligar

@@ -75,7 +75,7 @@ export function PhotoTheme({ photoUrl, current, onApply, onAddPhoto }: PhotoThem
         <div className="flex min-w-0 flex-1 flex-col">
           <span className="text-[14.5px] font-semibold text-text-primary">Tema da sua foto</span>
           <span className="text-[12.5px] leading-snug text-text-secondary">
-            {photoUrl ? "O Nexo usa as cores da sua foto de perfil para criar um tema que combina com você." : "Coloque uma foto no perfil e o Nexo cria um tema com as cores dela."}
+            {photoUrl ? "O Liame usa as cores da sua foto de perfil para criar um tema que combina com você." : "Coloque uma foto no perfil e o Liame cria um tema com as cores dela."}
           </span>
         </div>
       </div>

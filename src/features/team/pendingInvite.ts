@@ -1,4 +1,4 @@
-const KEY = "nexo_pending_invite";
+const KEY = "liame_pending_invite";
 
 /** Convite aberto antes de entrar: fica no aparelho até a pessoa fazer login (ou criar a conta). */
 export function savePendingInvite(token: string) {

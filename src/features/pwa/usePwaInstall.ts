@@ -25,7 +25,7 @@ const isStandalone = () =>
 const isIos = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
 /**
- * Instalar o Nexo como app. Android/Chrome: abre a instalação do sistema. iPhone: não existe esse botão no
+ * Instalar o Liame como app. Android/Chrome: abre a instalação do sistema. iPhone: não existe esse botão no
  * Safari, então a tela mostra o passo a passo (Compartilhar > Adicionar à Tela de Início).
  */
 export function usePwaInstall() {

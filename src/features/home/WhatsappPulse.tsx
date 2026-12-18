@@ -16,7 +16,7 @@ const WEEKDAY = (iso: string) =>
   });
 
 /**
- * O número principal do Nexo: quantas pessoas foram para o WhatsApp do dono nos últimos 7 dias
+ * O número principal do Liame: quantas pessoas foram para o WhatsApp do dono nos últimos 7 dias
  * (pela bio e pelo bot). Fica dentro do topo do Início, em vidro sobre o fundo vivo.
  */
 export function WhatsappPulse({

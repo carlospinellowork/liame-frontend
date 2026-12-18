@@ -26,7 +26,7 @@ interface DatePickerProps {
   className?: string;
 }
 
-/** Calendário do Nexo no lugar do campo de data do navegador. */
+/** Calendário do Liame no lugar do campo de data do navegador. */
 export function DatePicker({ value, onChange, id, label, min, max, placeholder = "Escolher dia", disabled, clearable, className = "" }: DatePickerProps) {
   const reduce = useReducedMotion();
   const trigger = useRef<HTMLButtonElement>(null);
@@ -146,7 +146,7 @@ function Column({ items, selected, label, onPick }: { items: string[]; selected:
   );
 }
 
-/** Hora do Nexo: duas colunas para tocar. Escolher os minutos fecha. */
+/** Hora do Liame: duas colunas para tocar. Escolher os minutos fecha. */
 export function TimePicker({ value, onChange, id, label, disabled, className = "" }: { value: string; onChange: (time: string) => void; id?: string; label?: string; disabled?: boolean; className?: string }) {
   const trigger = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);

@@ -40,7 +40,7 @@ export const useTourStore = create<TourStore>()(
       resetAllTours: () => set({ seenTours: {} as Record<TourKey, boolean> }),
     }),
     {
-      name: "nexo_tour_state",
+      name: "liame_tour_state",
     },
   ),
 );

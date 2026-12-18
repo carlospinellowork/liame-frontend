@@ -35,7 +35,7 @@ const SIZES = {
 } as const;
 
 /**
- * O celular padrão do Nexo para todas as prévias (Bio, landing pages, bot). Moldura de titânio escuro,
+ * O celular padrão do Liame para todas as prévias (Bio, landing pages, bot). Moldura de titânio escuro,
  * ilha no topo, barra de status e botões laterais. A tela é o filho; a barra de status fica por cima,
  * como num iPhone, então o conteúdo pode passar por baixo dela.
  */

@@ -11,7 +11,7 @@ interface LiveEvent {
   tone: "primary" | "accent";
 }
 
-// A jornada do cliente, mostrada como notificações ao vivo (só o que o Nexo faz de verdade).
+// A jornada do cliente, mostrada como notificações ao vivo (só o que o Liame faz de verdade).
 const EVENTS: LiveEvent[] = [
   { icon: CalendarCheck, title: "Horário marcado", detail: "pela conversa da sua bio", tone: "primary" },
   { icon: WhatsApp, title: "Cliente no seu WhatsApp", detail: "com a mensagem pronta", tone: "accent" },
@@ -40,7 +40,7 @@ export function LoginHero() {
   });
 
   return (
-    <section aria-label="Apresentação do Nexo" className="relative hidden flex-[1.15] flex-col justify-between overflow-hidden p-12 text-white lg:flex">
+    <section aria-label="Apresentação do Liame" className="relative hidden flex-[1.15] flex-col justify-between overflow-hidden p-12 text-white lg:flex">
       <MeshBackground />
 
       <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="relative">

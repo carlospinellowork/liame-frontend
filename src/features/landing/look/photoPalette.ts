@@ -1,7 +1,7 @@
 import type { BgType, ButtonShape, ButtonStyle, LandingLook } from "./types";
 
 /*
- * "Tema da sua foto": o Nexo lê as cores da foto de perfil (no próprio aparelho, sem IA e sem mandar a foto para
+ * "Tema da sua foto": o Liame lê as cores da foto de perfil (no próprio aparelho, sem IA e sem mandar a foto para
  * lugar nenhum) e monta temas que combinam com ela. Funções puras: a leitura dos pixels fica no componente.
  */
 

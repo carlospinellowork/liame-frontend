@@ -17,7 +17,7 @@ const GRAIN =
   "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>\")";
 
 /**
- * Fundo vivo do Nexo: luzes que se movem devagar num canvas pequeno, com grão por cima.
+ * Fundo vivo do Liame: luzes que se movem devagar num canvas pequeno, com grão por cima.
  * Pausa quando a aba não está visível e fica parado para quem pede menos movimento.
  */
 export function MeshBackground({ className = "" }: { className?: string }) {
