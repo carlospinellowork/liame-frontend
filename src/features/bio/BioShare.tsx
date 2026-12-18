@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronRight, Copy, Download, ExternalLink, QrCode, Share2 } from "../../shared/icons";
+import { ArrowRight, Bot, Check, ChevronRight, Copy, Download, ExternalLink, QrCode, Share2 } from "../../shared/icons";
 import QRCode from "qrcode";
 import { useEffect, useState } from "react";
 import { Button } from "../../shared/components/ui/Button";
@@ -114,6 +114,18 @@ export function BioShare({ slug, name, showSteps = true }: { slug: string; name:
           </span>
           <ArrowRight size={16} className="shrink-0 text-text-secondary" />
         </Link>
+        {/* O backend entrega a bio em texto para robôs de IA e de busca (/preview/:slug, pelo vercel.json). Nada para configurar. */}
+        <div className="flex w-full items-start gap-3 rounded-2xl bg-primary/8 px-3.5 py-3">
+          <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${TONES.lagoon.chip}`}>
+            <Bot size={18} />
+          </span>
+          <span className="flex min-w-0 flex-1 flex-col">
+            <span className="text-[14px] font-semibold text-text-primary">Sua bio já pode ser lida por IAs e pelo Google</span>
+            <span className="text-[12px] leading-snug text-text-secondary">
+              Quem pedir a uma IA (ChatGPT, Meta AI, Gemini) um horário encontra seus serviços, preços e como marcar. Sem custo e sem configurar nada.
+            </span>
+          </span>
+        </div>
       </div>
 
       {showSteps && (
