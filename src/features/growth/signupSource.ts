@@ -1,9 +1,9 @@
 /*
- * Como a conta chegou ao Liame (Etapa 17). O site manda `?via=selo|reserva|indicacao|site&ref=<bio>` para o login; o
+ * Como a conta chegou ao Liame (Etapa 17). O site manda `?via=selo|reserva|indicacao|site|instagram|tiktok&ref=<bio>` para o login; o
  * painel guarda isso no aparelho e manda uma vez depois do cadastro (o servidor só grava em conta nova).
  */
 const KEY = "liame_signup_source";
-const VIAS = ["selo", "reserva", "indicacao", "site"] as const;
+const VIAS = ["selo", "reserva", "indicacao", "site", "instagram", "tiktok"] as const;
 export type SignupVia = (typeof VIAS)[number];
 export interface SignupSource {
   via: SignupVia;

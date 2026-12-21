@@ -79,6 +79,8 @@ const VIAS: { key: AdminAccount["signupVia"]; label: string }[] = [
   { key: "reserva", label: "Página da reserva" },
   { key: "indicacao", label: "Indicação" },
   { key: "site", label: "Site" },
+  { key: "instagram", label: "Instagram do Liame" },
+  { key: "tiktok", label: "TikTok do Liame" },
   { key: null, label: "Sem marca" },
 ];
 
