@@ -62,6 +62,8 @@ export interface Booking {
   /** Com quem é (equipe); vazio sem equipe. */
   staffId?: string | null;
   staffName?: string | null;
+  /** Quando o lembrete do dia foi aberto; remarcar limpa. */
+  remindedAt?: string | null;
 }
 
 export const dayIn = (timeZone: string, instant: Date = new Date()) => instant.toLocaleDateString("sv-SE", { timeZone });

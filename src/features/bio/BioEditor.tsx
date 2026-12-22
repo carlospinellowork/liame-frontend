@@ -16,6 +16,7 @@ import { LookEditor } from "../landing/components/LookEditor";
 import { ThemePicker } from "../landing/components/ThemePicker";
 import { previewJourneyTransport } from "../landing/journey/transports";
 import { useJourney } from "../landing/journey/useJourney";
+import { BadgeSwitch } from "../plan/BadgeSwitch";
 import { PhotoTheme } from "../landing/look/PhotoTheme";
 import { isSocialKind, type LandingPageRecord, type LandingPageSettings, type LandingSection, type LandingTheme, type LinkItem, type LinkKind, MAX, type ProductItem, SOCIAL_KINDS, themeBg, themeIsDark } from "../landing/contract";
 import { BioBotTab } from "./BioBotTab";
@@ -441,6 +442,7 @@ export function BioEditor({ page, openInstagram = false }: { page: LandingPageRe
                     <LookEditor theme={draft.theme} look={draft.settings.look} fontHeading={draft.settings.fontHeading} onChange={(look) => change({ settings: { ...draft.settings, look } })} />
                   </div>
                 </details>
+                <BadgeSwitch shown={draft.settings.showBadge !== false} onChange={(showBadge) => change({ settings: { ...draft.settings, showBadge } })} />
                 <div className="flex flex-col gap-2">
                   <span className="text-[13px] font-semibold text-text-secondary">Compartilhar</span>
                   {!page.publishedAt && <p className="text-[12px] text-warning-strong">Publique a bio para o endereço funcionar.</p>}

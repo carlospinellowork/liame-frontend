@@ -28,6 +28,7 @@ import { Route as AppLandingBuilderRouteImport } from './pages/_app/landing-buil
 import { Route as AppLandingPagesRouteImport } from './pages/_app/landing-pages'
 import { Route as AppLeadsRouteImport } from './pages/_app/leads'
 import { Route as AppMinhaBioRouteImport } from './pages/_app/minha-bio'
+import { Route as AppPlanosRouteImport } from './pages/_app/planos'
 import { Route as AppQrCodesRouteImport } from './pages/_app/qr-codes'
 import { Route as AppResultsRouteImport } from './pages/_app/results'
 import { Route as AppSimulateRouteImport } from './pages/_app/simulate'
@@ -129,6 +130,11 @@ const AppMinhaBioRoute = AppMinhaBioRouteImport.update({
   path: '/minha-bio',
   getParentRoute: () => AppLayoutRoute,
 } as any)
+const AppPlanosRoute = AppPlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
+  getParentRoute: () => AppLayoutRoute,
+} as any)
 const AppQrCodesRoute = AppQrCodesRouteImport.update({
   id: '/qr-codes',
   path: '/qr-codes',
@@ -179,6 +185,7 @@ export interface FileRoutesByFullPath {
   '/landing-pages': typeof AppLandingPagesRoute
   '/leads': typeof AppLeadsRoute
   '/minha-bio': typeof AppMinhaBioRoute
+  '/planos': typeof AppPlanosRoute
   '/qr-codes': typeof AppQrCodesRoute
   '/results': typeof AppResultsRoute
   '/simulate': typeof AppSimulateRoute
@@ -204,6 +211,7 @@ export interface FileRoutesByTo {
   '/landing-pages': typeof AppLandingPagesRoute
   '/leads': typeof AppLeadsRoute
   '/minha-bio': typeof AppMinhaBioRoute
+  '/planos': typeof AppPlanosRoute
   '/qr-codes': typeof AppQrCodesRoute
   '/results': typeof AppResultsRoute
   '/simulate': typeof AppSimulateRoute
@@ -232,6 +240,7 @@ export interface FileRoutesById {
   '/_app/landing-pages': typeof AppLandingPagesRoute
   '/_app/leads': typeof AppLeadsRoute
   '/_app/minha-bio': typeof AppMinhaBioRoute
+  '/_app/planos': typeof AppPlanosRoute
   '/_app/qr-codes': typeof AppQrCodesRoute
   '/_app/results': typeof AppResultsRoute
   '/_app/simulate': typeof AppSimulateRoute
@@ -261,6 +270,7 @@ export interface FileRouteTypes {
     | '/landing-pages'
     | '/leads'
     | '/minha-bio'
+    | '/planos'
     | '/qr-codes'
     | '/results'
     | '/simulate'
@@ -286,6 +296,7 @@ export interface FileRouteTypes {
     | '/landing-pages'
     | '/leads'
     | '/minha-bio'
+    | '/planos'
     | '/qr-codes'
     | '/results'
     | '/simulate'
@@ -313,6 +324,7 @@ export interface FileRouteTypes {
     | '/_app/landing-pages'
     | '/_app/leads'
     | '/_app/minha-bio'
+    | '/_app/planos'
     | '/_app/qr-codes'
     | '/_app/results'
     | '/_app/simulate'
@@ -470,6 +482,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppMinhaBioRouteImport
       parentRoute: typeof AppLayoutRoute
     }
+    '/_app/planos': {
+      id: '/_app/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof AppPlanosRouteImport
+      parentRoute: typeof AppLayoutRoute
+    }
     '/_app/qr-codes': {
       id: '/_app/qr-codes'
       path: '/qr-codes'
@@ -527,6 +546,7 @@ interface AppLayoutRouteChildren {
   AppLandingPagesRoute: typeof AppLandingPagesRoute
   AppLeadsRoute: typeof AppLeadsRoute
   AppMinhaBioRoute: typeof AppMinhaBioRoute
+  AppPlanosRoute: typeof AppPlanosRoute
   AppQrCodesRoute: typeof AppQrCodesRoute
   AppResultsRoute: typeof AppResultsRoute
   AppSimulateRoute: typeof AppSimulateRoute
@@ -545,6 +565,7 @@ const AppLayoutRouteChildren: AppLayoutRouteChildren = {
   AppLandingPagesRoute: AppLandingPagesRoute,
   AppLeadsRoute: AppLeadsRoute,
   AppMinhaBioRoute: AppMinhaBioRoute,
+  AppPlanosRoute: AppPlanosRoute,
   AppQrCodesRoute: AppQrCodesRoute,
   AppResultsRoute: AppResultsRoute,
   AppSimulateRoute: AppSimulateRoute,

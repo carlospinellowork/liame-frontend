@@ -74,6 +74,15 @@ export const useBookingAction = () => {
   });
 };
 
+/** O dono abriu o lembrete no WhatsApp: a fila do dia anda. */
+export const useMarkReminded = () => {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: async (id: string) => (await api.post<Booking>(`/agenda/bookings/${id}/reminded`)).data,
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["bookings"] }),
+  });
+};
+
 export const useCreateBooking = () => {
   const queryClient = useQueryClient();
   return useMutation({

@@ -7,7 +7,7 @@ export const LEGAL = {
   responsible: "Carlos Pinello, pessoa física",
   city: "Poá, SP",
   email: "suporteliame@gmail.com",
-  updatedAt: "5 de novembro de 2026",
+  updatedAt: "22 de dezembro de 2026",
 };
 
 export interface LegalSection {
@@ -46,7 +46,7 @@ export const PRIVACY: LegalSection[] = [
     items: [
       "Conversas com o bot: as mensagens trocadas e as respostas que o bot guarda (por exemplo, o nome).",
       "Contato informado pelo próprio visitante na conversa (nome, telefone ou e-mail), que vira um lead para o negócio.",
-      "Reservas feitas na agenda do negócio: serviço, dia e horário, nome, WhatsApp e observação.",
+      "Reservas feitas na agenda do negócio: serviço, dia e horário, nome, WhatsApp, observação e quando o negócio abriu o lembrete do horário.",
       "Cliques nos links da bio e leituras de QR Code: só contamos. Para não contar a mesma pessoa duas vezes no mesmo dia, usamos um código anônimo feito a partir do endereço de internet com um segredo que troca todo dia e nunca é guardado. O endereço de internet não é salvo, e esse código é apagado em até um dia.",
     ],
   },
@@ -69,6 +69,7 @@ export const PRIVACY: LegalSection[] = [
       "Groq: quando um bot usa um bloco de inteligência artificial, a conversa daquele trecho é enviada para gerar a resposta.",
       "Resend: envio do e-mail de redefinição de senha, com o seu endereço de e-mail.",
       "Google: só para quem escolhe entrar com o Google.",
+      "Asaas: só para quem assina um plano pago. Enviamos nome, e-mail e CPF ou CNPJ para gerar a cobrança. O Liame não guarda o CPF ou CNPJ e nunca recebe os dados do cartão.",
       "Meta (WhatsApp e Instagram) e Telegram: só quando o negócio conecta esses canais; as mensagens passam por essas plataformas.",
     ],
   },
@@ -118,7 +119,7 @@ export const TERMS: LegalSection[] = [
     title: "Sobre o Liame e esta fase",
     paragraphs: [
       `O Liame é um serviço para criar bios que conversam, bots de atendimento, páginas e QR Codes. Ele é operado por ${LEGAL.responsible}, de ${LEGAL.city}, contato ${LEGAL.email}.`,
-      "O Liame está em fase de testes e é gratuito nesta fase. Recursos podem mudar, sair do ar ou ter falhas. Fazemos o possível para não perder dados, mas não garantimos disponibilidade contínua. Se um dia for preciso apagar dados de teste, avisamos antes.",
+      "O Liame está em fase de testes e, enquanto a cobrança não for aberta, é gratuito. Recursos podem mudar, sair do ar ou ter falhas. Fazemos o possível para não perder dados, mas não garantimos disponibilidade contínua. Se um dia for preciso apagar dados de teste, avisamos antes.",
     ],
   },
   {
@@ -155,6 +156,17 @@ export const TERMS: LegalSection[] = [
     title: "Inteligência artificial",
     paragraphs: [
       "Alguns recursos usam inteligência artificial para responder clientes, escrever páginas ou montar fluxos. A IA pode errar. Revise o que ela produz antes de publicar e não use as respostas dela como orientação médica, jurídica ou financeira.",
+    ],
+  },
+  {
+    title: "Planos pagos, cancelamento e reembolso",
+    items: [
+      "O plano Grátis continua grátis. Os planos pagos só são cobrados de quem assina, pelo preço mostrado em Planos antes do pagamento.",
+      "A assinatura renova sozinha todo mês ou todo ano, até você cancelar. O pagamento é feito pelo Asaas, com Pix, boleto ou cartão.",
+      "Você cancela sozinho, em Planos, quando quiser. O que já foi pago vale até o fim do período; depois, a conta volta ao Grátis e nada é apagado.",
+      `Arrependimento: até 7 dias depois do primeiro pagamento, devolvemos o valor inteiro. É só pedir pelo ${LEGAL.email}.`,
+      "Se um pagamento atrasar, o plano continua por mais 5 dias. Depois disso, a conta volta ao Grátis até o pagamento cair.",
+      "O preço de fundador do Pro mensal não aumenta para quem o garantiu. Se o preço normal mudar, avisamos antes da renovação.",
     ],
   },
   {

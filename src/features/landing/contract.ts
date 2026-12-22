@@ -231,7 +231,7 @@ export interface LandingPageSettings {
   look?: LandingLook;
   /** page = landing page completa; bio = link na bio */
   layout?: "page" | "bio";
-  /** Selo "feito com Liame" na bio. Hoje sempre aparece; planos futuros poderão desligar. */
+  /** Selo "feito com Liame" na bio. Só o plano pago desliga; o servidor confere. */
   showBadge?: boolean;
   /** A bio abre direto na conversa com o bot (jornada), com um toque para ver todos os links. */
   journeyFirst?: boolean;

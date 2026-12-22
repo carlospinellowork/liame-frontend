@@ -8,6 +8,8 @@ import { Button } from "../../shared/components/ui/Button";
 import { toast } from "../../shared/components/ui/toast-store";
 import { useWorkspaceRole } from "../../shared/hooks/useWorkspaceRole";
 import { Calendar, CheckCircle2, ChevronDown, Clock, Lock, Phone, Plus, WhatsApp, X } from "../../shared/icons";
+import { canRemind, reminderLink } from "./reminder";
+import { RemindSheet } from "./RemindSheet";
 import { type AgendaData, type Booking, dayIn, durationLabel, longDay, money, revenueOf, timeIn, weekdayOf, whatsappOfCustomer } from "./types";
 
 const toMinutes = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5));
@@ -19,13 +21,6 @@ const STATUS = {
   CONFIRMED: <Badge tone="success">Confirmada</Badge>,
   CANCELLED: <Badge tone="neutral">Cancelada</Badge>,
 };
-
-/** Abre o WhatsApp do cliente com o lembrete escrito: é o dono que envia, sem API e sem custo. */
-function reminderLink(booking: Booking, timeZone: string) {
-  const day = new Date(booking.startsAt).toLocaleDateString("pt-BR", { timeZone, weekday: "long", day: "2-digit", month: "2-digit" });
-  const text = `Oi, ${booking.customerName}! Passando para lembrar do seu horário de ${booking.serviceName}: ${day}, às ${timeIn(booking.startsAt, timeZone)}. Até lá!`;
-  return `${whatsappOfCustomer(booking.customerPhone)}?text=${encodeURIComponent(text)}`;
-}
 
 function PersonRow({ booking, timeZone, open, onToggle, onMove, onCancelled }: { booking: Booking; timeZone: string; open: boolean; onToggle: () => void; onMove: (b: Booking) => void; onCancelled: (b: Booking) => void }) {
   const { mutateAsync, isPending, variables } = useBookingAction();
@@ -148,8 +143,10 @@ export function DayPanel({ agenda, date, direction, activeId, onActive, onSetup,
   // Com equipe, dá para ver o dia de uma pessoa só.
   const team = agenda.staff.filter((m) => m.active);
   const [person, setPerson] = useState<string | null>(null);
+  const [reminding, setReminding] = useState(false);
   const bookings = isPlaceholderData ? undefined : person ? data?.filter((b) => b.staffId === person) : data;
   const day = useMemo(() => buildDay(date, bookings ?? [], agenda, today), [date, bookings, agenda, today]);
+  const toRemind = day.live.filter(canRemind);
   const blocked = blocks.filter((b) => dayIn(timeZone, new Date(b.startsAt)) <= date && date < dayIn(timeZone, new Date(b.endsAt)));
   const closed = !agenda.config.hours.some((h) => h.day === weekdayOf(date));
   const occupation = day.openMinutes ? Math.min(100, Math.round((day.busyMinutes / day.openMinutes) * 100)) : 0;
@@ -197,9 +194,16 @@ export function DayPanel({ agenda, date, direction, activeId, onActive, onSetup,
               </div>
             )}
             {services.length > 0 && (
-              <Button variant="secondary" icon={Plus} className="h-11 md:h-9" onClick={() => onNew(date)}>
-                Nova reserva
-              </Button>
+              <div className="flex gap-2">
+                <Button variant="secondary" icon={Plus} className="h-11 flex-1 md:h-9" onClick={() => onNew(date)}>
+                  Nova reserva
+                </Button>
+                {toRemind.length > 0 && (
+                  <Button variant="secondary" icon={WhatsApp} className="h-11 flex-1 md:h-9" onClick={() => setReminding(true)}>
+                    Lembrar ({toRemind.filter((b) => !b.remindedAt).length})
+                  </Button>
+                )}
+              </div>
             )}
           </header>
 
@@ -285,6 +289,7 @@ export function DayPanel({ agenda, date, direction, activeId, onActive, onSetup,
           </div>
         </motion.div>
       </AnimatePresence>
+      {reminding && <RemindSheet bookings={toRemind} timeZone={timeZone} onClose={() => setReminding(false)} />}
     </aside>
   );
 }
